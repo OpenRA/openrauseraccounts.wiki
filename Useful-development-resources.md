@@ -1,5 +1,5 @@
 # Twig
-* Reference including some things the official documentation does not include: https://github.com/vito/chyrp/wiki/Twig-Reference
+* Reference including some things the official documentation does not include (outdated but still helpful): https://github.com/vito/chyrp/wiki/Twig-Reference
 
 # phpbb
 * phpBB 3.2 Development Documentation: https://area51.phpbb.com/docs/dev/3.2.x/
