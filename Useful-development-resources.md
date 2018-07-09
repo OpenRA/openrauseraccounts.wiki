@@ -14,3 +14,6 @@
 
 # SSH Key generator
 * http://travistidwell.com/jsencrypt/demo/
+
+# PHP
+* var_dump() to error log: https://gist.github.com/mkolb/2379498
