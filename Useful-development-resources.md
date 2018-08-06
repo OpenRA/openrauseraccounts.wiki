@@ -17,3 +17,6 @@
 
 # PHP
 * var_dump() to error log: https://gist.github.com/mkolb/2379498
+
+# MySQL
+* Log all queries: https://stackoverflow.com/a/20485975
