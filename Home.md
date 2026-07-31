@@ -55,7 +55,7 @@ Player:
 | `Fingerprint` | string | The player fingerprint that was looked up. |
 | `PublicKey` | string | The public key associated with the player identity. |
 | `KeyRevoked` | boolean | Indicates whether the associated public key has been revoked. |
-| `ProfileID` | integer | Numeric phpBB forum profile/user ID. See `https://forum.openra.net/memberlist.php?mode=viewprofile&u={id}` |
+| `ProfileID` | integer | Numeric phpBB forum profile/user ID. See `https://oraladder.net/player/{id}` or `https://forum.openra.net/memberlist.php?mode=viewprofile&u={id}` |
 | `ProfileName` | string | Forum username associated with the fingerprint. |
 | `ProfileRank` | string | Forum rank or title for the user. |
 | `Avatar` | object | Avatar image metadata. |
