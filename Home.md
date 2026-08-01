@@ -58,7 +58,7 @@ Player:
 | `KeyRevoked` | boolean | Indicates whether the associated public key has been revoked. |
 | `ProfileID` | integer | Numeric phpBB forum profile/user ID. See `https://oraladder.net/player/{id}` or `https://forum.openra.net/memberlist.php?mode=viewprofile&u={id}` |
 | `ProfileName` | string | Forum username associated with the fingerprint. |
-| `Date` | string | SQL or ISO-like datetime: `YYYY-MM-DD HH:mm:ss` |
+| `Joined` | string | SQL or ISO-like datetime: `YYYY-MM-DD HH:mm:ss` |
 | `ProfileRank` | string | Forum rank or title for the user. |
 | `Avatar` | object | Avatar image metadata. |
 | `Badges` | object | Badge metadata associated with the forum profile. |
